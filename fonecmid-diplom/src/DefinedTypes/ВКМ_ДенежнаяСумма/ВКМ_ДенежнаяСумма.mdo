@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c92faeb6-8d2e-48b9-b39a-82624761bc13">
+  <producedTypes>
+    <containerType typeId="513732f6-3a53-4ae5-afce-325688f4cb38" valueTypeId="1caa46a2-d173-454b-8bbb-f896c6e7bbdd"/>
+  </producedTypes>
+  <name>ВКМ_ДенежнаяСумма</name>
+  <synonym>
+    <key>ru</key>
+    <value>ВКМ денежная сумма</value>
+  </synonym>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>15</precision>
+      <scale>2</scale>
+      <nonNegative>true</nonNegative>
+    </numberQualifiers>
+  </type>
+</mdclass:DefinedType>
